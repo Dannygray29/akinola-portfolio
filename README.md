@@ -2,7 +2,7 @@
 
 ### AI-Assisted Junior Full-Stack Developer • Research • Business Intelligence • Automation
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-181717?logo=github)](https://github.com/Dannygray29/akinola-portfolio)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Website-181717?logo=github)](index.html)
 [![Projects](https://img.shields.io/badge/Projects-Explore-0A66C2)](PROJECTS.md)
 [![Research](https://img.shields.io/badge/Research-Portfolio-087E8B)](RESEARCH-PORTFOLIO.md)
 [![Services](https://img.shields.io/badge/Services-Contact-00A86B)](SERVICES.md)
@@ -10,7 +10,7 @@
 
 > **Evidence-first portfolio:** self-directed technology projects, research, business intelligence, experimentation, digital products, and AI-assisted development.
 
-[**Research Portfolio →**](RESEARCH-PORTFOLIO.md) · [**View Projects →**](PROJECTS.md) · [**View Services →**](SERVICES.md) · [**Read CV →**](CV.md) · [**GitHub Profile →**](https://github.com/Dannygray29)
+[**Portfolio Website →**](index.html) · [**Research Portfolio →**](RESEARCH-PORTFOLIO.md) · [**Case Study 01 →**](RESEARCH-CASE-STUDY-01-NIGERIA-MSME-DIGITAL-ADOPTION.md) · [**Case Study 02 →**](RESEARCH-CASE-STUDY-02-NIGERIA-MSME-SUPPORT-ECOSYSTEM.md) · [**Research CV →**](CV-RESEARCH-FOCUS.md) · [**GitHub Profile →**](https://github.com/Dannygray29)
 
 ---
 
@@ -38,7 +38,7 @@ I support clearly scoped, remote research and writing tasks with traceable sourc
 
 - [Research portfolio and services](RESEARCH-PORTFOLIO.md)
 - [Business research workflow and quality controls](BUSINESS-RESEARCH-WORKFLOW.md)
-- [Illustrative research deliverable](SAMPLE-RESEARCH-DELIVERABLE.md)
+- [Case Study 01: Nigeria MSME digital adoption](RESEARCH-CASE-STUDY-01-NIGERIA-MSME-DIGITAL-ADOPTION.md)\n- [Case Study 02: Nigeria MSME support ecosystem](RESEARCH-CASE-STUDY-02-NIGERIA-MSME-SUPPORT-ECOSYSTEM.md)\n- [Organisation research tracker (CSV/Excel)](SME-SUPPORT-ECOSYSTEM-TRACKER.csv)\n- [Research-focused CV](CV-RESEARCH-FOCUS.md)\n- [Illustrative research deliverable](SAMPLE-RESEARCH-DELIVERABLE.md)
 
 The research samples are independently prepared demonstrations, not paid client assignments. No fictional example is presented as a real lead or buyer.
 
@@ -80,7 +80,7 @@ This list is not a claim of independent professional-level proficiency in every 
 | --- | --- |
 | [Research Portfolio](RESEARCH-PORTFOLIO.md) | Research, business intelligence, prospecting, and reporting |
 | [Research Workflow](BUSINESS-RESEARCH-WORKFLOW.md) | Evidence standards and research process |
-| [Research Sample](SAMPLE-RESEARCH-DELIVERABLE.md) | Clearly labelled illustrative deliverable |
+| [Case Study 01](RESEARCH-CASE-STUDY-01-NIGERIA-MSME-DIGITAL-ADOPTION.md) | Market research with published sources |\n| [Case Study 02](RESEARCH-CASE-STUDY-02-NIGERIA-MSME-SUPPORT-ECOSYSTEM.md) | Institutional and programme mapping |\n| [Organisation Tracker](SME-SUPPORT-ECOSYSTEM-TRACKER.csv) | Source-linked organisation research dataset |\n| [Research CV](CV-RESEARCH-FOCUS.md) | CV aligned to research and business support roles |\n| [Research Sample](SAMPLE-RESEARCH-DELIVERABLE.md) | Clearly labelled illustrative deliverable |
 | [Services](SERVICES.md) | Development, research, automation, and documentation enquiries |
 | [CV](CV.md) | Background and project experience |
 | [Projects](PROJECTS.md) | Detailed project portfolio |
