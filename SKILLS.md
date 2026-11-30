@@ -1,59 +1,56 @@
 # Skills & Capabilities
 
-## Core capabilities
+## Research and information analysis
+- Desk research and structured information gathering
+- Market and industry scans
+- Company and competitor research
+- Source evaluation and fact-checking
+- Evidence summaries and research documentation
+- Identification of information gaps and limitations
 
-### AI-Assisted Full-Stack Development
+## Business research and lead generation
+- B2B prospect identification against defined criteria
+- Company profiling and business-directory research
+- Lead-list and prospect-database development
+- Buyer, supplier, distributor, and partner mapping
+- Public website and contact-route research
+- Preliminary opportunity screening and fit notes
+
+## Writing and reporting
+- Research briefs and executive summaries
+- Business profiles and comparison tables
+- Proposal-support research
+- Clear written summaries and structured findings
+- Content drafting, editing, and proofreading
+- Spreadsheet-based reporting
+
+## AI-assisted productivity
+- Research prompt design
+- AI-assisted synthesis and information organisation
+- Review and correction of AI-generated outputs
+- Source validation and quality control
+- Workflow documentation
+
+## AI-assisted full-stack development
 - Translating ideas and requirements into project plans
-- Using AI tools for coding assistance and technical exploration
-- Working with web application and backend/data workflows
+- AI-assisted coding and technical exploration
+- Web application and backend/data workflows
 - Iterative debugging and troubleshooting
-- Prototyping and testing support
-- Technical documentation
+- Prototyping, testing support, and documentation
 
-### Digital Product Development
-- Feature and requirements organization
-- Turning concepts into practical digital projects
-- Exploring web applications and digital products
-- Iterative product improvement
-- Product workflow and architecture exploration
-
-### Technology Research
-- Internet research
-- AI-assisted technical research
-- Information gathering and comparison
-- Research documentation
-- Exploring unfamiliar technologies
-
-### Problem Solving & Troubleshooting
-- Breaking complex requirements into smaller tasks
-- Investigating technical errors
-- Comparing possible solutions
-- Testing changes and iterating
-- Using AI-assisted investigation to learn unfamiliar systems
-
-### Digital Operations, Automation & Developer Tooling
-- Workflow organization
-- Controlled automation concepts
-- Git/GitHub workflows
+## Digital operations and developer tooling
+- Workflow organisation and controlled automation concepts
+- Git and GitHub workflows
 - Termux-based development tooling
-- Project orchestration concepts
-- Approval-gated task workflows
-
-### Learning & Adaptability
-- Self-directed learning
-- Learning unfamiliar technologies with AI assistance
-- Experimentation and curiosity
-- Continuous improvement
-
-### Project Organization & Documentation
-- GitHub repository organization
-- Requirements and feature documentation
-- Project notes and implementation decisions
-- Structured project workflows
-- Evidence-based project documentation
+- Shell scripting and project organisation
+- Requirements and implementation documentation
 
 ## Technologies encountered through projects
 
-TypeScript • JavaScript • React • Next.js • Python • HTML • CSS • FastAPI • Supabase • PostgreSQL • SQLite • REST APIs • AI/LLM integrations • Ollama • Playwright • APScheduler • Git • GitHub • GitHub Actions • Android/Gradle • Termux • Shell scripting • OAuth/PKCE concepts • Environment variables • Secret-management and security practices
+JavaScript • TypeScript • React • Next.js • Python • HTML • CSS • FastAPI • Supabase • PostgreSQL • SQLite • REST APIs • AI/LLM integrations • Ollama • Playwright • APScheduler • Git • GitHub • GitHub Actions • Android/Gradle • Termux • Shell scripting • OAuth/PKCE concepts • Environment variables • Secret-management practices
 
-**Important:** The technology list describes tools used or explored through AI-assisted projects. It is not a claim of independent professional-level proficiency in every listed technology.
+**Important:** Skills and technologies listed here reflect tools used or explored through self-directed and AI-assisted projects. They are not a claim of formal professional experience or independent professional-level proficiency in every item.
+
+## Work preferences
+
+Open to remote, text-based research, writing, reporting, business research, and clearly scoped digital assignments. Availability, schedule, and deliverables are agreed per opportunity.
