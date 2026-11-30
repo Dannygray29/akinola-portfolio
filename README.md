@@ -1,139 +1,101 @@
 # Akinola Ayomide Daniel
 
-### AI-Assisted Junior Full-Stack Developer • Digital Products • Research • Automation
+### AI-Assisted Junior Full-Stack Developer • Research • Business Intelligence • Automation
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore-181717?logo=github)](https://github.com/Dannygray29/akinola-portfolio)
 [![Projects](https://img.shields.io/badge/Projects-Explore-0A66C2)](PROJECTS.md)
+[![Research](https://img.shields.io/badge/Research-Portfolio-087E8B)](RESEARCH-PORTFOLIO.md)
 [![Services](https://img.shields.io/badge/Services-Contact-00A86B)](SERVICES.md)
 [![CV](https://img.shields.io/badge/CV-View-2E7D32)](CV.md)
-[![Learning](https://img.shields.io/badge/Status-Actively%20Learning-F59E0B)](#current-focus)
 
-> **Evidence-first portfolio:** self-directed technology projects, research, experimentation, digital products, and AI-assisted development.
+> **Evidence-first portfolio:** self-directed technology projects, research, business intelligence, experimentation, digital products, and AI-assisted development.
 
-[**View Projects →**](PROJECTS.md) · [**View Services →**](SERVICES.md) · [**Read CV →**](CV.md) · [**GitHub Profile →**](https://github.com/Dannygray29)
+[**Research Portfolio →**](RESEARCH-PORTFOLIO.md) · [**View Projects →**](PROJECTS.md) · [**View Services →**](SERVICES.md) · [**Read CV →**](CV.md) · [**GitHub Profile →**](https://github.com/Dannygray29)
 
 ---
 
-## 👋 About me
+## About me
 
-I am an aspiring junior full-stack developer based in Nigeria, building practical digital projects through self-directed learning and AI-assisted development. My interests include digital products, web technologies, automation, technology research, data, developer tooling, and digital operations.
+I am a Nigeria-based, self-directed technology builder developing practical digital projects through AI-assisted development. Alongside software and automation projects, I work on structured desk research, company and market research, prospect identification, information verification, and written reporting.
 
-I currently have **no formal professional work experience**. This portfolio focuses on work I have actually explored and built rather than unsupported employment history, qualifications, or achievements.
+I have **no formal professional work experience yet**. This portfolio focuses on self-directed work and demonstration samples rather than unsupported employment history, qualifications, clients, or achievements.
 
-## 🤖 How I work
-
-AI is an important part of my current development workflow. I use AI tools to assist with:
-
-- Technical research and learning
-- Requirements exploration and ideation
-- Coding and implementation assistance
-- Prototyping
-- Debugging and troubleshooting
-- Testing support
-- Documentation
-- Iterative project improvement
-
-I direct requirements, evaluate results, test where practical, and iterate while developing stronger understanding of the underlying technologies. **AI-assisted project work is not presented as equivalent to formal professional software-engineering experience.**
-
-## 🧭 Core capabilities
+## Core capabilities
 
 | Area | Practical focus |
 | --- | --- |
-| **AI-Assisted Development** | Requirements, coding assistance, debugging, prototyping, testing support |
-| **Full-Stack Product Development** | Web applications, backend/data workflows, feature planning, iterative improvement |
-| **Technology Research** | Internet research, technical investigation, comparison, documentation |
-| **Problem Solving** | Breaking problems down, investigating errors, testing solutions |
-| **Automation & Developer Tooling** | Workflow design, controlled automation, Termux/GitHub tooling |
-| **Learning & Adaptability** | Self-directed learning, experimentation, unfamiliar tools |
-| **Documentation** | Project organization, technical notes, requirements, implementation records |
+| **Research & Information Analysis** | Desk research, market and industry scans, company research, source checking, evidence summaries |
+| **Business Research & Lead Generation** | B2B prospect discovery, company profiling, lead-list development, buyer/supplier mapping, public contact-route research |
+| **Writing & Reporting** | Research briefs, executive summaries, business profiles, comparison tables, proposal-support research |
+| **AI-Assisted Productivity** | Prompt design, AI-assisted synthesis, output review, fact-checking, workflow documentation |
+| **AI-Assisted Development** | Requirements exploration, coding assistance, debugging, prototyping, testing support |
+| **Digital Product Development** | Web applications, backend/data workflows, feature planning, iterative improvement |
+| **Automation & Developer Tooling** | Workflow design, GitHub, Termux, shell scripting, controlled automation concepts |
 
-## 🚀 Selected projects
+## Research and business intelligence
 
-### 01 · SocialFlow
-**Social-media automation · AI-assisted development · workflow automation**
+I support clearly scoped, remote research and writing tasks with traceable sources and transparent limitations.
 
-A self-hosted project exploring research, planning, content generation, review, scheduling, publishing, and analytics workflows.
+- [Research portfolio and services](RESEARCH-PORTFOLIO.md)
+- [Business research workflow and quality controls](BUSINESS-RESEARCH-WORKFLOW.md)
+- [Illustrative research deliverable](SAMPLE-RESEARCH-DELIVERABLE.md)
 
-**Attribution:** Fork-derived project. Upstream work is not presented as wholly original.
+The research samples are independently prepared demonstrations, not paid client assignments. No fictional example is presented as a real lead or buyer.
 
-[**Open SocialFlow →**](https://github.com/Dannygray29/SocialFlow)
+## Selected technology projects
 
-### 02 · GreyVerse
-**Gaming & esports · full-stack product development · online platform**
+### SocialFlow
+Social-media automation and AI-assisted workflow exploration. This is a fork-derived project; upstream work is not claimed as wholly original.
 
+[Open SocialFlow](https://github.com/Dannygray29/SocialFlow)
+
+### GreyVerse
 A football competition-management platform for Dream League Soccer and eFootball, exploring player accounts, game-specific leagues and tournaments, rankings, rewards, and match workflows.
 
 **Status:** Under development.
 
-[**Open GreyVerse →**](https://github.com/Dannygray29/Greyverse)
+[Open GreyVerse](https://github.com/Dannygray29/Greyverse)
 
-### 03 · Greyvona Technologies
-**Digital products · web applications · deployment · technology operations**
+### Terhux
+A private Android/Termux and GitHub developer-tooling project exploring controlled phone-based development workflows.
 
-A broader technology project exploring digital products, web applications, backend services, deployment, integrations, and digital operations.
+**Status:** Private development project.
 
-**Status:** Private development repository.
+### StoryForge Agent
+An AI-oriented project exploring content workflows and platform integrations.
 
-### 04 · Terhux
-**Android · Termux · GitHub integration · developer tooling · controlled automation**
+**Status:** Private development project.
 
-A private project exploring a generic GitHub-to-Termux command bridge and project-orchestration layer for phone-based development. It supports registered projects, approval-gated tasks, structured results, project-aware concurrent workers, resumable AI runs, and automatic recovery.
+[Read detailed project portfolio](PROJECTS.md)
 
-**Status:** Private development repository.
+## Technology exposure
 
-### 05 · StoryForge Agent
-**AI · content workflows · platform integrations**
+Technologies encountered, used, or explored through AI-assisted projects include JavaScript, TypeScript, React, Next.js, Python, HTML, CSS, FastAPI, Supabase, PostgreSQL, SQLite, REST APIs, AI/LLM integrations, Git, GitHub, GitHub Actions, Termux, shell scripting, Playwright, and Android/Gradle.
 
-An AI-oriented project exploring automated content workflows and integrations with external platforms and services.
+This list is not a claim of independent professional-level proficiency in every technology.
 
-**Status:** Private development repository.
-
-[**Read the detailed project portfolio →**](PROJECTS.md)
-
-## 🧰 Technology exposure
-
-> Technologies below are **encountered, used, or explored through AI-assisted projects**. They should not be interpreted as a claim of independent professional-level proficiency in every item.
-
-| Category | Technologies |
-| --- | --- |
-| Languages & web | JavaScript · TypeScript · React · Next.js · HTML · CSS · Python |
-| Backend & data | FastAPI · Supabase · PostgreSQL · SQLite · REST APIs |
-| AI & automation | AI/LLM integrations · Ollama · Playwright · APScheduler |
-| Development & delivery | Git · GitHub · GitHub Actions · Termux · Shell scripting · Android/Gradle |
-| Security & integrations | OAuth/PKCE concepts · environment variables · secret-management practices |
-
-## 🎯 Current focus
-
-- Strengthening independent full-stack technical understanding
-- Improving project quality and documentation
-- Building practical digital products
-- Exploring AI and controlled automation workflows
-- Growing research and problem-solving capabilities
-- Preparing for future technology opportunities
-
-## 📚 Portfolio documents
+## Portfolio documents
 
 | Document | Purpose |
 | --- | --- |
-| [Services](SERVICES.md) | Development, automation, documentation, and QA enquiries |
-| [CV](CV.md) | Professional CV and experience summary |
+| [Research Portfolio](RESEARCH-PORTFOLIO.md) | Research, business intelligence, prospecting, and reporting |
+| [Research Workflow](BUSINESS-RESEARCH-WORKFLOW.md) | Evidence standards and research process |
+| [Research Sample](SAMPLE-RESEARCH-DELIVERABLE.md) | Clearly labelled illustrative deliverable |
+| [Services](SERVICES.md) | Development, research, automation, and documentation enquiries |
+| [CV](CV.md) | Background and project experience |
 | [Projects](PROJECTS.md) | Detailed project portfolio |
-| [Skills](SKILLS.md) | Core capabilities and technology exposure |
-| [Education](EDUCATION.md) | Education and learning approach |
-| [Security](SECURITY.md) | Security and responsible-project principles |
-| [Contributing](CONTRIBUTING.md) | Feedback and contribution guidance |
+| [Skills](SKILLS.md) | Capabilities and technology exposure |
 
-## 📫 Contact
+## Contact
 
-**Akinola Ayomide Daniel**  
-🇳🇬 Nigeria  
-📧 princedanielhaywhy2003@gmail.com  
-💻 [GitHub — Dannygray29](https://github.com/Dannygray29)
+**Akinola Ayomide Daniel** · Nigeria  
+Email: princedanielhaywhy2003@gmail.com  
+GitHub: [Dannygray29](https://github.com/Dannygray29)
 
-For project enquiries, include the repository link, problem description, expected outcome, and any relevant constraints.
+For an enquiry, include the research question or project scope, expected deliverable, deadline, and relevant constraints.
 
-## 🔎 Integrity & attribution
+## Integrity and attribution
 
-This portfolio follows an evidence-first standard. Project status, technical exposure, AI assistance, employment history, qualifications, and attribution are described conservatively. Fork-derived or externally sourced work is attributed rather than presented as wholly original work.
+This portfolio distinguishes self-directed projects from formal employment, demonstration samples from paid client work, AI-assisted output from independently verified evidence, and fork-derived work from original contributions. Project status and limitations are stated conservatively.
 
-> **The goal: show real learning, real experimentation, and real project evidence.**
+> **The goal: show real work, traceable research, honest limitations, and practical capability.**
